@@ -1,0 +1,6 @@
+snake\model\LevelTest.class
+snake\model\LeaderboardTest$InMemoryRepository.class
+snake\model\GameTest.class
+snake\model\GameTest$1.class
+snake\db\JdbcHighScoreRepositoryTest.class
+snake\model\LeaderboardTest.class
